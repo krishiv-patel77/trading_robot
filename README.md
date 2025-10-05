@@ -1,8 +1,5 @@
-Okay so while the wifi is off, I need to make an overarching plan for this project and what I want to do with it. 
-
-Need to be very specific in how you want this bot to function. It is essentially a personal library for dealing with Oanda bots so I can also put this as a Github Repo as well. It is single-asset right now but if it works i'll add multi-asset capabilities. 
-
-I think what I want is to use this library to have multiple bots running at the same time and then make a portfolio thing which can manage all bots and stuff idk think it through and be very specific. 
-
-Need to do unit tests as well
+## Project Outline
+- Essentially a library for creating automated trading bots with Oanda API.
+- Incomplete project as Oanda API is for forex only and thus limited in its capabilities. I have also switched over to Interactive Brokers API and this project is slightly older even though it is being commited now.
+- There will be a newer version of this when I decide to make a trading bot using IB but for now this is an incomplete attempt at creating a modular trading bot library. The idea was that even though every trading strategy is different, the underlying mechanism besides the rules of the strategy are the same and thus my goal was to create a library which allows me to define rules however I want whilst using the underlying objects provided for the universal functionalities like calculating indicators, order management and placement, etc. 
 
